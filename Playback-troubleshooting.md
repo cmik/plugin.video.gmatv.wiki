@@ -10,6 +10,9 @@
 - **A removed video.** GMA sometimes removes a video from YouTube after a while: the episode stays listed but can't be played.
 - Check your Internet connection, and raise *HTTP request time out* in the *Advanced* settings on a slow network.
 
+## The video freezes after a few seconds
+On some devices, the picture freezes a few seconds after the start while the sound may go on. Turning off the hardware acceleration of Kodi usually solves it: *Settings* > *Player* > *Videos* (set the settings level to *Advanced* or *Expert* at the bottom left if the option is not shown), then turn off *Allow hardware acceleration*. The name of the option depends on the device: *VideoToolbox* on a Mac, *DXVA2* on Windows, *MediaCodec* on Android and Fire TV. It doesn't happen on every device: leave it on if your videos play well, as decoding without it uses more processor.
+
 ## A show or an episode is missing
 See [Catalog](Catalog#when-something-is-missing-or-wrong).
 
