@@ -5,6 +5,7 @@ Defaults in brackets. The settings are in two pages, *General* and *Advanced*.
 ## General
 **Menu settings**
 - *Display GMA.tv's website sections* [on]: the *GMA Play Home* entry of the root menu.
+- *Display My List* [on]: the *My List* entry of the root menu (see [Menus](Menus)).
 - *Episodes per page* [16].
 - *Use show logo* [off]: shows the logo of a show instead of its picture in the lists.
 

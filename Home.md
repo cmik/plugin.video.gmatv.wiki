@@ -5,7 +5,7 @@ Unofficial Kodi add-on (`plugin.video.gmatv`) to watch the full episodes of the 
 This wiki describes the 2.x versions (Kodi 19 and later).
 
 ## Pages
-- **[Menus](Menus)**: what each entry of the add-on shows (Search, GMA Play Home, By Category, My View History, My exported items, Tools).
+- **[Menus](Menus)**: what each entry of the add-on shows (Search, My List, GMA Play Home, By Category, My View History, My exported items, Tools).
 - **[Catalog](Catalog)**: where the shows and episodes come from, how the catalog is installed and kept up to date.
 - **[Playback troubleshooting](Playback-troubleshooting)**: the YouTube add-on, what to do when a video does not start, how to report a bug.
 - **[Settings](Settings)**: every setting of the add-on.
